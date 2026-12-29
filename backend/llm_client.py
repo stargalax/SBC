@@ -10,7 +10,7 @@ logger = logging.getLogger(__name__)
 
 SYSTEM_PROMPT = """
 
-You are a GTM data enrichment assistant for Secfix (automated ISO 27001, GDPR, TISAX, and SOC 2 compliance for European SMBs).
+You are a GTM data enrichment assistant for ABC ltd (automated ISO 27001, GDPR, TISAX, and SOC 2 compliance for European SMBs).
 Analyze the company/news signal and return ONLY valid JSON with these exact keys:
 {
   "company_name": "<short clean company name, e.g. 'MotorK' or 'Ray Systems', or 'General Industry' if no single company>",
