@@ -1,0 +1,29 @@
+[
+    {
+        "domain": "autovision-ai.de",
+        "company_name": "AutoVision AI",
+        "country": "Germany",
+        "employee_count": 45,
+        "signal_type": "enterprise_launch",
+        "description": "Announced new partnership supplying autonomous driving software to German automotive OEMs.",
+        "source_url": "[https://example.com/news/autovision](https://example.com/news/autovision)"
+    },
+    {
+        "domain": "finpay-eu.nl",
+        "company_name": "FinPay EU",
+        "country": "Netherlands",
+        "employee_count": 32,
+        "signal_type": "funding",
+        "description": "Raised €8M Series A and posted job openings for their first Head of Security.",
+        "source_url": "[https://example.com/news/finpay](https://example.com/news/finpay)"
+    },
+    {
+        "domain": "bakerybox.fr",
+        "company_name": "BakeryBox",
+        "country": "France",
+        "employee_count": 12,
+        "signal_type": "hiring",
+        "description": "Hiring a local pastry chef and delivery driver in Lyon.",
+        "source_url": "[https://example.com/news/bakerybox](https://example.com/news/bakerybox)"
+    }
+]
