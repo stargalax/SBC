@@ -15,7 +15,7 @@ app = FastAPI(title="ABC ltd AI Sales Research & Outreach Agent")
 # Allow local React (Vite) dev server to call the API
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=["http://localhost:5173", "https://sbc-ruddy-theta.vercel.app"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
