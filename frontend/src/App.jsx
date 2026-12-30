@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const API_BASE = "http://localhost:8000";
+const API_BASE = "https://sbc-xzl7.onrender.com";
 
 export default function App() {
   const [leads, setLeads] = useState([]);
