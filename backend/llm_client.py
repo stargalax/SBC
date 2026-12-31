@@ -43,6 +43,8 @@ def _call_groq(prompt: str) -> str:
             {"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": prompt}
         ],
+        timeout=60.0,
+        max_retries=1,
         temperature=0.1,
         max_completion_tokens=500,
         stream=False
