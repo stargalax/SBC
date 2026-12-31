@@ -36,15 +36,14 @@ def _call_gemini(prompt: str) -> str:
 
 def _call_groq(prompt: str) -> str:
     from groq import Groq
-    client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+    client = Groq(api_key=os.getenv("GROQ_API_KEY"),timeout=60.0,
+    max_retries=1)
     completion = client.chat.completions.create(
         model="openai/gpt-oss-120b",
         messages=[
             {"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": prompt}
         ],
-        timeout=60.0,
-        max_retries=1,
         temperature=0.1,
         max_completion_tokens=500,
         stream=False
